@@ -1,0 +1,7 @@
+📁 logitrack/
+├── app.py
+├── requirements.txt
+├── schema.sql
+└── 📁 templates/
+    ├── index.html
+    └── add.html
